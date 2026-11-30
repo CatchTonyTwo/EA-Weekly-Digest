@@ -1,47 +1,6 @@
 {
-  "generated": "2026-11-23T15:49:16.018536+00:00",
+  "generated": "2026-11-30T16:44:23.264204+00:00",
   "this_week": [
-    {
-      "description": "Altruismo Eficaz y Racionalidad Madrid **Club de lectura racionalista** La [racionalidad](https://www.lesswrong.com/tag/rationality) es el arte de pensar de formas que conduzcan a creencias certeras y a la toma de buenas decisiones. En este club de lectura proponemos periódicamente textos (artículos, capítulos de libros) relacionados con la racionalidad y los comentamos de forma informal y desenfadada en una reunión por videoconferencia. Esta semana comentaremos **estos artículos:** * **[Beautif",
-      "title": "Club de lectura: posts de LessWrong",
-      "start": "2026-11-24T21:30:00+00:00",
-      "end": "2026-11-24T22:30:00+00:00",
-      "venue": "",
-      "url": "https://www.meetup.com/effective-altruism-madrid/events/317197360/",
-      "source": "EA Madrid (Meetup)",
-      "organizer": "EA Madrid",
-      "ours": false,
-      "relevant_note": "",
-      "all_day": false
-    },
-    {
-      "description": "",
-      "title": "Effective altruism coworking session",
-      "start": "2026-11-25T09:00:00+00:00",
-      "end": "2026-11-25T12:00:00+00:00",
-      "venue": "AKASHA Hub Barcelona, Carrer de la Verneda, 19, Nave 1, Sant Martí, 08018 Barcelona, Spain",
-      "url": "https://luma.com/e9e1wr02",
-      "source": "EA Barcelona (Luma)",
-      "organizer": "",
-      "ours": true,
-      "relevant_note": "",
-      "all_day": false
-    },
-    {
-      "description": "Altruismo Eficaz y Racionalidad Madrid ¡Hola a todos! Volvemos con nuestra reunión mensual de EA Madrid! Para los que todavía no nos conocéis, nos reunimos para hablar de altruismo eficaz: un movimiento dedicado a explorar cómo podemos mejorar el mundo y ayudar a la gente de una manera más efectiva. Solemos hablar de temas como intervenciones para mitigar la pobreza extrema, inteligencia artificial, bienestar animal, racionalidad o filosofía moral. La idea es juntarnos en **un ambiente relajado ",
-      "title": "Social de Altruismo Eficaz: Noviembre",
-      "start": "2026-11-27T20:30:00+00:00",
-      "end": "2026-11-27T22:30:00+00:00",
-      "venue": "",
-      "url": "https://www.meetup.com/effective-altruism-madrid/events/317524800/",
-      "source": "EA Madrid (Meetup)",
-      "organizer": "EA Madrid",
-      "ours": false,
-      "relevant_note": "",
-      "all_day": false
-    }
-  ],
-  "coming_up": [
     {
       "description": "Altruismo Eficaz y Racionalidad Madrid **Club de lectura racionalista** La [racionalidad](https://www.lesswrong.com/tag/rationality) es el arte de pensar de formas que conduzcan a creencias certeras y a la toma de buenas decisiones. En este club de lectura proponemos textos (artículos, capítulos de libros) relacionados con la racionalidad periódicamente y los comentamos de forma informal y desenfadada en una reunión por videoconferencia. **Finalizamos con *A Dialogue On Consciousness* de Torin A",
       "title": "Club de lectura: A Dialogue on Consciousness",
@@ -67,7 +26,9 @@
       "ours": false,
       "relevant_note": "Not organised by us but relevant!",
       "all_day": false
-    },
+    }
+  ],
+  "coming_up": [
     {
       "description": "",
       "title": "Effective altruism coworking session",
@@ -80,111 +41,124 @@
       "ours": true,
       "relevant_note": "",
       "all_day": false
+    },
+    {
+      "description": "Altruismo Eficaz y Racionalidad Madrid **Club de lectura racionalista** La [racionalidad](https://www.lesswrong.com/tag/rationality) es el arte de pensar de formas que conduzcan a creencias certeras y a la toma de buenas decisiones. En este club de lectura proponemos periódicamente textos (artículos, capítulos de libros) relacionados con la racionalidad y los comentamos de forma informal y desenfadada en una reunión por videoconferencia. Esta semana comentaremos **estos artículos:** * **[The Sec",
+      "title": "Club de lectura: posts de LessWrong",
+      "start": "2026-12-15T21:30:00+00:00",
+      "end": "2026-12-15T22:30:00+00:00",
+      "venue": "",
+      "url": "https://www.meetup.com/effective-altruism-madrid/events/317628812/",
+      "source": "EA Madrid (Meetup)",
+      "organizer": "EA Madrid",
+      "ours": false,
+      "relevant_note": "",
+      "all_day": false
     }
   ],
   "opportunities": [],
   "jobs": {
     "Remote — Europe": [
       {
-        "title": "Policy Careers Manager",
-        "org": "Impactful Policy Careers",
-        "url": "https://www.impactfulpolicycareers.com/career-pathways-manager?fbclid=IwY2xjawVYj2VleHRuA2FlbQIxMQBwZG9mAWJyaWQRMThqTzhZemdqQU9RSjVUTmNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfbS5eL20eqNdR23NNk3tfNr6ZcQDVArGDi3UwaBlP1KN6xhOSk1IVsvmNAcA_aem_sYArNG5HTlA4IFAutnewng&utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-17T00:00:00+00:00",
-        "closes": "2026-11-29T00:00:00+00:00",
+        "title": "Project Associate, AI and Emerging Technologies",
+        "org": "Centre for Humanitarian Dialogue",
+        "url": "https://hdcentre.org/careers/project-associate-ai-and-emerging-technologies-2/?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-11-23T00:00:00+00:00",
+        "closes": "2026-12-03T00:00:00+00:00",
         "tier": "Remote — Europe",
-        "location": "Remote, Europe",
+        "location": "Geneva, Switzerland, Remote, Europe",
         "source": "80,000 Hours job board"
       },
       {
-        "title": "Researcher, Technical AI Governance",
+        "title": "Communications and Advocacy Officer",
         "org": "Le Centre pour la Sécurité de l'IA",
-        "url": "https://cesia.org/en/careers/technical-ai-governance-researcher/?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-16T00:01:00+00:00",
+        "url": "https://cesia.org/en/careers/communications-advocacy-officer/?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-11-27T00:02:00+00:00",
+        "closes": "2026-12-11T00:00:00+00:00",
+        "tier": "Remote — Europe",
+        "location": "Paris, France, Remote, Europe",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "Operations and Grants Associate",
+        "org": "Effektiv Spenden",
+        "url": "https://effektiv-spenden.org/karriere/operations-grants-associate/?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-11-24T00:00:00+00:00",
         "closes": "2026-12-15T00:00:00+00:00",
         "tier": "Remote — Europe",
-        "location": "Remote, Europe",
+        "location": "Berlin, Germany, Remote, Germany",
         "source": "80,000 Hours job board"
       },
       {
-        "title": "Talent Pool, Senior Policy Experts in AI",
-        "org": "The School for Moral Ambition",
-        "url": "https://careers.moralambition.org/en/jobs/8629605-talent-pool-senior-policy-experts-in-ai/f9411b71-1451-4af0-b5bc-eb8d79ae71dd?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-18T00:00:00+00:00",
-        "closes": null,
+        "title": "Intern, Information Technology (Spring 2027)",
+        "org": "INHR",
+        "url": "https://docs.google.com/document/d/1hVedw2Ml1aLCPMyYpR_jDy5PgYUS9cHZ/edit?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-11-23T00:00:00+00:00",
+        "closes": "2026-12-18T00:00:00+00:00",
         "tier": "Remote — Europe",
-        "location": "Remote, Europe",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Talent Pool, AI Hardware Experts",
-        "org": "The School for Moral Ambition",
-        "url": "https://careers.moralambition.org/en/jobs/8629604-talent-pool-ai-hardware-experts/f2fc2603-c16e-452c-974d-9f75a0df9e76?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-18T00:00:00+00:00",
-        "closes": null,
-        "tier": "Remote — Europe",
-        "location": "Remote, Europe",
+        "location": "Geneva, Switzerland, Remote, Global",
         "source": "80,000 Hours job board"
       }
     ],
     "Remote — Global": [
       {
-        "title": "Mentor, Supervised Program for Alignment Research (Spring 2027)",
-        "org": "Kairos",
-        "url": "https://sparai.org/mentors/?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-17T00:03:00+00:00",
-        "closes": "2026-11-30T00:00:00+00:00",
-        "tier": "Remote — Global",
-        "location": "Remote, Global",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Course, AI Safety in China (December 2026)",
-        "org": "Hong Kong AI Safety Hub",
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfDLVAVjlth9dLbpfRSJLbn7bHTFV1C5jEwip8_nd17hLAlIA/viewform?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-17T00:00:00+00:00",
-        "closes": "2026-11-30T00:00:00+00:00",
-        "tier": "Remote — Global",
-        "location": "Remote, Global",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Lead Research Engineer, AI Evaluations and Red Teaming",
-        "org": "Syntony",
-        "url": "https://www.syntonyresearch.ai/work/ai-evaluation-engineer/?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-17T00:00:00+00:00",
-        "closes": null,
-        "tier": "Remote — Global",
-        "location": "Remote, Global",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "AI Safety Residency",
-        "org": "Women Who Do Data",
-        "url": "https://www.w2d2.org/blog/2026-11-ai-safety-residency?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-17T00:00:00+00:00",
-        "closes": null,
-        "tier": "Remote — Global",
-        "location": "Remote, Global",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Talent Pool, Founders in AI",
-        "org": "The School for Moral Ambition",
-        "url": "https://careers.moralambition.org/en/jobs/8552014-talent-pool-founders-in-ai/ebfa1339-d2fa-4eb4-a9a1-b1557d4556f3?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-18T00:00:00+00:00",
-        "closes": null,
-        "tier": "Remote — Global",
-        "location": "Remote, Global",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Loss of Control Lead, Frontier Safety",
-        "org": "FAR AI",
-        "url": "https://jobs.ashbyhq.com/far.ai/944c8ddd-8dd6-4fa2-aa54-6e8ed4fd3c15?embed=js&utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-20T00:04:13+00:00",
-        "closes": null,
+        "title": "Communications Director",
+        "org": "Tarbell Center for AI Journalism",
+        "url": "https://www.tarbellcenter.org/careers/communications-director?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-11-30T00:04:47+00:00",
+        "closes": "2026-12-20T00:00:00+00:00",
         "tier": "Remote — Global",
         "location": "Remote, Global, Remote, USA",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "Managing Director",
+        "org": "Tarbell Center for AI Journalism",
+        "url": "https://www.tarbellcenter.org/careers/managing-director?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-11-30T00:04:43+00:00",
+        "closes": "2026-12-20T00:00:00+00:00",
+        "tier": "Remote — Global",
+        "location": "Remote, Global, Remote, USA",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "Director, Special Projects",
+        "org": "Tarbell Center for AI Journalism",
+        "url": "https://www.tarbellcenter.org/careers/director-of-special-projects?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-11-30T00:04:42+00:00",
+        "closes": "2026-12-20T00:00:00+00:00",
+        "tier": "Remote — Global",
+        "location": "Remote, Global, Remote, USA",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "Career Bootcamp, AI Safety",
+        "org": "Centre for Effective Altruism",
+        "url": "https://www.effectivealtruism.org/courses/bootcamp?utm_source=80k_collections_board",
+        "posted": "2026-11-30T00:05:00+00:00",
+        "closes": "2027-01-11T00:00:00+00:00",
+        "tier": "Remote — Global",
+        "location": "Remote, Global",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "Director of Operations / Chief Operating Officer",
+        "org": "Effective Institutions Project",
+        "url": "https://effectiveinstitutionsproject.org/open_position/director-of-operations-coo/?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-11-30T00:00:00+00:00",
+        "closes": null,
+        "tier": "Remote — Global",
+        "location": "Remote, Global",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "Operations Lead",
+        "org": "Outcapped",
+        "url": "https://www.outcapped.com/outcapped-careers/?ashby_jid=df440daf-dac7-49ee-aeac-c9d576e3e5dd&utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-11-30T00:00:00+00:00",
+        "closes": null,
+        "tier": "Remote — Global",
+        "location": "Remote, Global",
         "source": "80,000 Hours job board"
       }
     ]

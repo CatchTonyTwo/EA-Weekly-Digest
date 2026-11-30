@@ -1,13 +1,13 @@
 # Source health report
-Run: 2026-11-23 15:49 UTC
+Run: 2026-11-30 16:44 UTC
 
 | Source | Status | Items | Note |
 |---|---|---|---|
-| EA Barcelona (Luma) | ✅ ok | 84 | 84 events in feed |
+| EA Barcelona (Luma) | ✅ ok | 83 | 83 events in feed |
 | EA UPF (Luma) | ✅ ok | 6 | 6 events in feed |
 | All Tech is Human BCN (Luma) | ✅ ok | 9 | 9 events in feed |
 | AI Safety Barcelona (Luma user page) | ⚠️ empty | 0 | no Luma calendar found on this page (user profiles without a calendar have no feed — ask the organizer for their calendar link, or check the page manually: https://luma.com/user/aisafetybcn |
-| EA Madrid (Meetup) | ✅ ok | 3 | 3 events in feed |
+| EA Madrid (Meetup) | ✅ ok | 2 | 2 events in feed |
 | ESALogika (Meetup) | ⚠️ empty | 0 | 0 events in feed |
 | Social Impact Meetups (Meetup) | ✅ ok | 1 | 1 events in feed |
 | Norrsken events (Firecrawl) | ➖ skipped | 0 | skipped — set FIRECRAWL_API_KEY to enable (free tier at firecrawl.dev). Check manually: https://www.norrsken.org/events |
