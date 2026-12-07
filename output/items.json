@@ -1,34 +1,6 @@
 {
-  "generated": "2026-11-30T16:44:23.264204+00:00",
+  "generated": "2026-12-07T16:48:24.381438+00:00",
   "this_week": [
-    {
-      "description": "Altruismo Eficaz y Racionalidad Madrid **Club de lectura racionalista** La [racionalidad](https://www.lesswrong.com/tag/rationality) es el arte de pensar de formas que conduzcan a creencias certeras y a la toma de buenas decisiones. En este club de lectura proponemos textos (artículos, capítulos de libros) relacionados con la racionalidad periódicamente y los comentamos de forma informal y desenfadada en una reunión por videoconferencia. **Finalizamos con *A Dialogue On Consciousness* de Torin A",
-      "title": "Club de lectura: A Dialogue on Consciousness",
-      "start": "2026-12-01T21:30:00+00:00",
-      "end": "2026-12-01T23:00:00+00:00",
-      "venue": "",
-      "url": "https://www.meetup.com/effective-altruism-madrid/events/317524888/",
-      "source": "EA Madrid (Meetup)",
-      "organizer": "EA Madrid",
-      "ours": false,
-      "relevant_note": "",
-      "all_day": false
-    },
-    {
-      "description": "The Social Impact Meetups Our social impact Meetup is back! At a time when securing and sustaining funding has become more challenging for many organizations in the impact space, we are coming together to reflect on the outcomes of COP31, share resilient leadership experiences and practices, learn from one another, and connect Welcome and Introduction by Devex (5 min) - Alex Cabaret Mini-Briefing: Key Outcomes from COP31 (10 min) - Lluis Vilardell Talk and Practice: Resilient Leadership - Naviga",
-      "title": "COP31 Outcomes and Leading Impact in times of uncertainty",
-      "start": "2026-12-03T19:00:00+00:00",
-      "end": "2026-12-03T21:00:00+00:00",
-      "venue": "",
-      "url": "https://www.meetup.com/barcelona-international-development-professionals/events/317352530/",
-      "source": "Social Impact Meetups (Meetup)",
-      "organizer": "The Social Impact Meetups",
-      "ours": false,
-      "relevant_note": "Not organised by us but relevant!",
-      "all_day": false
-    }
-  ],
-  "coming_up": [
     {
       "description": "",
       "title": "Effective altruism coworking session",
@@ -40,6 +12,34 @@
       "organizer": "",
       "ours": true,
       "relevant_note": "",
+      "all_day": false
+    }
+  ],
+  "coming_up": [
+    {
+      "description": "Altruismo Eficaz y Racionalidad Madrid ¿Cómo se consigue que la evidencia sobre bienestar animal se traduzca en cambios reales? [Jesús del Saz](https://www.linkedin.com/in/jesussazquintero/), especialista en incidencia institucional del [Observatorio de Bienestar Animal (OBA)](https://observatoriodebienestaranimal.org), presentará el trabajo conjunto que desarrolla la organización para mejorar la vida de los animales. A través de casos prácticos, como la transición hacia sistemas sin jaulas para",
+      "title": "Qué estrategias son más efectivas para reducir el sufrimiento animal en España",
+      "start": "2026-12-14T19:30:00+00:00",
+      "end": "2026-12-14T21:00:00+00:00",
+      "venue": "",
+      "url": "https://www.meetup.com/effective-altruism-madrid/events/317634214/",
+      "source": "EA Madrid (Meetup)",
+      "organizer": "EA Madrid",
+      "ours": false,
+      "relevant_note": "",
+      "all_day": false
+    },
+    {
+      "description": "",
+      "title": "Responsible Tech Barcelona : drinks* & networking",
+      "start": "2026-12-15T18:00:00+00:00",
+      "end": "2026-12-15T20:00:00+00:00",
+      "venue": "Bar 64 | Chess-inspired cocktail bar, Pg. de St. Joan, 23, Eixample, 08010 Barcelona, Spain",
+      "url": "https://luma.com/wtqfoyow",
+      "source": "All Tech is Human BCN (Luma)",
+      "organizer": "All Tech is Human BCN",
+      "ours": false,
+      "relevant_note": "Not organised by us but relevant!",
       "all_day": false
     },
     {
@@ -58,104 +58,62 @@
   ],
   "opportunities": [],
   "jobs": {
-    "Remote — Europe": [
-      {
-        "title": "Project Associate, AI and Emerging Technologies",
-        "org": "Centre for Humanitarian Dialogue",
-        "url": "https://hdcentre.org/careers/project-associate-ai-and-emerging-technologies-2/?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-23T00:00:00+00:00",
-        "closes": "2026-12-03T00:00:00+00:00",
-        "tier": "Remote — Europe",
-        "location": "Geneva, Switzerland, Remote, Europe",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Communications and Advocacy Officer",
-        "org": "Le Centre pour la Sécurité de l'IA",
-        "url": "https://cesia.org/en/careers/communications-advocacy-officer/?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-27T00:02:00+00:00",
-        "closes": "2026-12-11T00:00:00+00:00",
-        "tier": "Remote — Europe",
-        "location": "Paris, France, Remote, Europe",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Operations and Grants Associate",
-        "org": "Effektiv Spenden",
-        "url": "https://effektiv-spenden.org/karriere/operations-grants-associate/?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-24T00:00:00+00:00",
-        "closes": "2026-12-15T00:00:00+00:00",
-        "tier": "Remote — Europe",
-        "location": "Berlin, Germany, Remote, Germany",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Intern, Information Technology (Spring 2027)",
-        "org": "INHR",
-        "url": "https://docs.google.com/document/d/1hVedw2Ml1aLCPMyYpR_jDy5PgYUS9cHZ/edit?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-23T00:00:00+00:00",
-        "closes": "2026-12-18T00:00:00+00:00",
-        "tier": "Remote — Europe",
-        "location": "Geneva, Switzerland, Remote, Global",
-        "source": "80,000 Hours job board"
-      }
-    ],
     "Remote — Global": [
       {
-        "title": "Communications Director",
-        "org": "Tarbell Center for AI Journalism",
-        "url": "https://www.tarbellcenter.org/careers/communications-director?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-30T00:04:47+00:00",
-        "closes": "2026-12-20T00:00:00+00:00",
+        "title": "Alignment Scientist / Engineer",
+        "org": "AE Studio",
+        "url": "https://grnh.se/43mtxhhh4us?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-04T00:00:00+00:00",
+        "closes": null,
         "tier": "Remote — Global",
-        "location": "Remote, Global, Remote, USA",
+        "location": "Remote, Global, Los Angeles, CA",
         "source": "80,000 Hours job board"
       },
       {
-        "title": "Managing Director",
-        "org": "Tarbell Center for AI Journalism",
-        "url": "https://www.tarbellcenter.org/careers/managing-director?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-30T00:04:43+00:00",
-        "closes": "2026-12-20T00:00:00+00:00",
-        "tier": "Remote — Global",
-        "location": "Remote, Global, Remote, USA",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Director, Special Projects",
-        "org": "Tarbell Center for AI Journalism",
-        "url": "https://www.tarbellcenter.org/careers/director-of-special-projects?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-30T00:04:42+00:00",
-        "closes": "2026-12-20T00:00:00+00:00",
-        "tier": "Remote — Global",
-        "location": "Remote, Global, Remote, USA",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Career Bootcamp, AI Safety",
-        "org": "Centre for Effective Altruism",
-        "url": "https://www.effectivealtruism.org/courses/bootcamp?utm_source=80k_collections_board",
-        "posted": "2026-11-30T00:05:00+00:00",
-        "closes": "2027-01-11T00:00:00+00:00",
-        "tier": "Remote — Global",
-        "location": "Remote, Global",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Director of Operations / Chief Operating Officer",
-        "org": "Effective Institutions Project",
-        "url": "https://effectiveinstitutionsproject.org/open_position/director-of-operations-coo/?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-30T00:00:00+00:00",
+        "title": "Project Tailwind, Call for Ambitious AI Safety Initiatives",
+        "org": "Coefficient Giving",
+        "url": "https://coefficientgiving.org/tailwind/?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-04T00:00:00+00:00",
         "closes": null,
         "tier": "Remote — Global",
         "location": "Remote, Global",
         "source": "80,000 Hours job board"
       },
       {
-        "title": "Operations Lead",
-        "org": "Outcapped",
-        "url": "https://www.outcapped.com/outcapped-careers/?ashby_jid=df440daf-dac7-49ee-aeac-c9d576e3e5dd&utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-11-30T00:00:00+00:00",
+        "title": "Head of Talent and People",
+        "org": "Lucid Computing",
+        "url": "https://jobs.ashbyhq.com/lucidcomputing/fa7eb842-fdc9-4ae3-924e-c5993afcc8fa?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-07T00:00:00+00:00",
+        "closes": null,
+        "tier": "Remote — Global",
+        "location": "San Francisco Bay Area, London, UK",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "List of Events for Career Capital",
+        "org": "Various Event Organisers",
+        "url": "https://airtable.com/app53PsYpHxJW61l3/shrjyF9rqLVH2xdTR/tblBeumzf4BGqrc0z?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-07T00:00:00+00:00",
+        "closes": null,
+        "tier": "Remote — Global",
+        "location": "Various, Global, Remote, Global",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "Expression of Interest, Outreach Copywriter",
+        "org": "80,000 Hours",
+        "url": "https://jobs.ashbyhq.com/80000hours/d095919b-1dd0-4aaa-9975-7828824d878a?utm_source=80kwebsite",
+        "posted": "2026-12-07T00:04:41+00:00",
+        "closes": null,
+        "tier": "Remote — Global",
+        "location": "Remote, Global",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "Data Scientist / Senior Data Scientist, AI Policy",
+        "org": "SecureBio",
+        "url": "https://securebio.org/careers/data-scientist-policy?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-07T00:04:55+00:00",
         "closes": null,
         "tier": "Remote — Global",
         "location": "Remote, Global",
