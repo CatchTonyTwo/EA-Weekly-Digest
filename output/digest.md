@@ -1,52 +1,58 @@
 *EA Weekly Digest — EA Barcelona*
-_Draft generated Monday, Dec 07 17:48 (Europe/Madrid)_. _Review, edit, personalise — then send._
+_Draft generated Monday, Dec 14 23:13 (Europe/Madrid)_. _Review, edit, personalise — then send._
 
 👇 *THIS WEEK*
 
-🗓️ *Effective altruism coworking session*
-> 🗓️ Wednesday, Dec 9 | 10:00 – 13:00
-> 📍 Sopa Barcelona (Carrer de Roc Boronat)
-> 👉 https://luma.com/kz8n4xs7
-
-🗓️ *COMING UP SOON*
-
-🗓️ *Qué estrategias son más efectivas para reducir el sufrimiento animal en España* _(Organised by EA Madrid)_
-> 🗓️ Monday, Dec 14 | 20:30 – 22:00
-> 👉 https://www.meetup.com/effective-altruism-madrid/events/317634214/
-
 🗓️ *Responsible Tech Barcelona : drinks* & networking* _(Not organised by us but relevant!)_
-> 🗓️ Tuesday, Dec 15 | 19:00 – 21:00
+> 🗓️ *Tomorrow* (Tuesday, Dec 15 | 19:00 – 21:00)
 > 📍 Bar 64 | Chess-inspired cocktail bar (Pg. de St. Joan)
 > 👉 https://luma.com/wtqfoyow
 
 🗓️ *Club de lectura: posts de LessWrong* _(Organised by EA Madrid)_
-> 🗓️ Tuesday, Dec 15 | 22:30 – 23:30
+> 🗓️ *Tomorrow* (Tuesday, Dec 15 | 22:30 – 23:30)
 > 👉 https://www.meetup.com/effective-altruism-madrid/events/317628812/
 
 🚀 *OPPORTUNITIES & JOBS*
 
+📍 *Remote — Europe*
+
+💼 *Expression of Interest, Incubator Lead* — Effective Altruism Netherlands
+> 🌍 Remote, Netherlands
+> ⏰ Deadline: Dec 14
+> 👉 https://effectiefaltruisme.nl/en/incubator?utm_source=80000hours&utm_medium=job-board
+
 📍 *Remote — Global*
 
-💼 *Alignment Scientist / Engineer* — AE Studio
-> 🌍 Remote, Global, Los Angeles, CA
-> 👉 https://grnh.se/43mtxhhh4us?utm_source=80000hours&utm_medium=job-board
-
-💼 *Project Tailwind, Call for Ambitious AI Safety Initiatives* — Coefficient Giving
+💼 *Content Editors and Specialists* — Centre for Effective Altruism
 > 🌍 Remote, Global
-> 👉 https://coefficientgiving.org/tailwind/?utm_source=80000hours&utm_medium=job-board
+> ⏰ Deadline: Jan 04
+> 👉 https://www.centreforeffectivealtruism.org/careers?ashby_jid=f500ed7b-4ce1-4068-b178-2722a49555c5&utm_source=80000hours&utm_medium=job-board
 
-💼 *Head of Talent and People* — Lucid Computing
-> 🌍 San Francisco Bay Area, London, UK
-> 👉 https://jobs.ashbyhq.com/lucidcomputing/fa7eb842-fdc9-4ae3-924e-c5993afcc8fa?utm_source=80000hours&utm_medium=job-board
+💼 *Digital Minds Fellowship (Summer 2027)* — Cambridge University, Cambridge Digital Minds
+> 🌍 Cambridge, UK, Remote, Global
+> ⏰ Deadline: Jan 31
+> 👉 https://digitalminds.cam/fellowship/?utm_source=80000hours&utm_medium=job-board
 
-💼 *List of Events for Career Capital* — Various Event Organisers
-> 🌍 Various, Global, Remote, Global
-> 👉 https://airtable.com/app53PsYpHxJW61l3/shrjyF9rqLVH2xdTR/tblBeumzf4BGqrc0z?utm_source=80000hours&utm_medium=job-board
+💼 *Research Engineer* — FAR AI
+> 🌍 Remote, Global, San Francisco Bay Area
+> 👉 https://jobs.ashbyhq.com/far.ai/52e76732-999b-402f-a908-c4e8b3e7714b?embed=js&utm_source=80000hours&utm_medium=job-board
 
-💼 *Expression of Interest, Outreach Copywriter* — 80,000 Hours
+💼 *Volunteer, Communications Team* — PauseAI
 > 🌍 Remote, Global
-> 👉 https://jobs.ashbyhq.com/80000hours/d095919b-1dd0-4aaa-9975-7828824d878a?utm_source=80kwebsite
+> 👉 https://forms.gle/RBji4MKCmyUKtyHZ6?utm_source=80000hours&utm_medium=job-board
 
-💼 *Data Scientist / Senior Data Scientist, AI Policy* — SecureBio
+💼 *Evaluation Auditor, Training and Certification Programme* — Generality Labs
+> 🌍 London, UK, Remote, Global
+> 👉 https://generality.org/careers/evaluation-auditor/?utm_source=80000hours&utm_medium=job-board
+
+💼 *Head of the Effective Altruism Infrastructure Fund* — Centre for Effective Altruism
 > 🌍 Remote, Global
-> 👉 https://securebio.org/careers/data-scientist-policy?utm_source=80000hours&utm_medium=job-board
+> 👉 https://www.centreforeffectivealtruism.org/careers?ashby_jid=8e148719-fe10-44bf-9172-35e8b1ea99df&utm_source=80000hours&utm_medium=job-board
+
+💡 Quieter week — a good moment to point people to evergreen resources:
+
+📚 Intro to EA and other courses: https://www.effectivealtruism.org/courses
+
+🤖 BlueDot AI safety courses: https://bluedot.org/courses
+
+🗓️ BlueDot events calendar: https://luma.com/bluedotevents

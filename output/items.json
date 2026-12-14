@@ -1,34 +1,6 @@
 {
-  "generated": "2026-12-07T16:48:24.381438+00:00",
+  "generated": "2026-12-14T22:13:50.010757+00:00",
   "this_week": [
-    {
-      "description": "",
-      "title": "Effective altruism coworking session",
-      "start": "2026-12-09T09:00:00+00:00",
-      "end": "2026-12-09T12:00:00+00:00",
-      "venue": "Sopa Barcelona, Carrer de Roc Boronat, 114, Sant Martí, 08018 Barcelona, Spain",
-      "url": "https://luma.com/kz8n4xs7",
-      "source": "EA Barcelona (Luma)",
-      "organizer": "",
-      "ours": true,
-      "relevant_note": "",
-      "all_day": false
-    }
-  ],
-  "coming_up": [
-    {
-      "description": "Altruismo Eficaz y Racionalidad Madrid ¿Cómo se consigue que la evidencia sobre bienestar animal se traduzca en cambios reales? [Jesús del Saz](https://www.linkedin.com/in/jesussazquintero/), especialista en incidencia institucional del [Observatorio de Bienestar Animal (OBA)](https://observatoriodebienestaranimal.org), presentará el trabajo conjunto que desarrolla la organización para mejorar la vida de los animales. A través de casos prácticos, como la transición hacia sistemas sin jaulas para",
-      "title": "Qué estrategias son más efectivas para reducir el sufrimiento animal en España",
-      "start": "2026-12-14T19:30:00+00:00",
-      "end": "2026-12-14T21:00:00+00:00",
-      "venue": "",
-      "url": "https://www.meetup.com/effective-altruism-madrid/events/317634214/",
-      "source": "EA Madrid (Meetup)",
-      "organizer": "EA Madrid",
-      "ours": false,
-      "relevant_note": "",
-      "all_day": false
-    },
     {
       "description": "",
       "title": "Responsible Tech Barcelona : drinks* & networking",
@@ -56,64 +28,77 @@
       "all_day": false
     }
   ],
+  "coming_up": [],
   "opportunities": [],
   "jobs": {
+    "Remote — Europe": [
+      {
+        "title": "Expression of Interest, Incubator Lead",
+        "org": "Effective Altruism Netherlands",
+        "url": "https://effectiefaltruisme.nl/en/incubator?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-08T00:00:00+00:00",
+        "closes": "2026-12-14T00:00:00+00:00",
+        "tier": "Remote — Europe",
+        "location": "Remote, Netherlands",
+        "source": "80,000 Hours job board"
+      }
+    ],
     "Remote — Global": [
       {
-        "title": "Alignment Scientist / Engineer",
-        "org": "AE Studio",
-        "url": "https://grnh.se/43mtxhhh4us?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-12-04T00:00:00+00:00",
-        "closes": null,
+        "title": "Content Editors and Specialists",
+        "org": "Centre for Effective Altruism",
+        "url": "https://www.centreforeffectivealtruism.org/careers?ashby_jid=f500ed7b-4ce1-4068-b178-2722a49555c5&utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-11T00:03:00+00:00",
+        "closes": "2027-01-04T00:00:00+00:00",
         "tier": "Remote — Global",
-        "location": "Remote, Global, Los Angeles, CA",
+        "location": "Remote, Global",
         "source": "80,000 Hours job board"
       },
       {
-        "title": "Project Tailwind, Call for Ambitious AI Safety Initiatives",
-        "org": "Coefficient Giving",
-        "url": "https://coefficientgiving.org/tailwind/?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-12-04T00:00:00+00:00",
+        "title": "Digital Minds Fellowship (Summer 2027)",
+        "org": "Cambridge University, Cambridge Digital Minds",
+        "url": "https://digitalminds.cam/fellowship/?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-10T00:01:00+00:00",
+        "closes": "2027-01-31T00:00:00+00:00",
+        "tier": "Remote — Global",
+        "location": "Cambridge, UK, Remote, Global",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "Research Engineer",
+        "org": "FAR AI",
+        "url": "https://jobs.ashbyhq.com/far.ai/52e76732-999b-402f-a908-c4e8b3e7714b?embed=js&utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-10T00:00:00+00:00",
+        "closes": null,
+        "tier": "Remote — Global",
+        "location": "Remote, Global, San Francisco Bay Area",
+        "source": "80,000 Hours job board"
+      },
+      {
+        "title": "Volunteer, Communications Team",
+        "org": "PauseAI",
+        "url": "https://forms.gle/RBji4MKCmyUKtyHZ6?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-10T00:01:00+00:00",
         "closes": null,
         "tier": "Remote — Global",
         "location": "Remote, Global",
         "source": "80,000 Hours job board"
       },
       {
-        "title": "Head of Talent and People",
-        "org": "Lucid Computing",
-        "url": "https://jobs.ashbyhq.com/lucidcomputing/fa7eb842-fdc9-4ae3-924e-c5993afcc8fa?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-12-07T00:00:00+00:00",
+        "title": "Evaluation Auditor, Training and Certification Programme",
+        "org": "Generality Labs",
+        "url": "https://generality.org/careers/evaluation-auditor/?utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-10T00:02:00+00:00",
         "closes": null,
         "tier": "Remote — Global",
-        "location": "San Francisco Bay Area, London, UK",
+        "location": "London, UK, Remote, Global",
         "source": "80,000 Hours job board"
       },
       {
-        "title": "List of Events for Career Capital",
-        "org": "Various Event Organisers",
-        "url": "https://airtable.com/app53PsYpHxJW61l3/shrjyF9rqLVH2xdTR/tblBeumzf4BGqrc0z?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-12-07T00:00:00+00:00",
-        "closes": null,
-        "tier": "Remote — Global",
-        "location": "Various, Global, Remote, Global",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Expression of Interest, Outreach Copywriter",
-        "org": "80,000 Hours",
-        "url": "https://jobs.ashbyhq.com/80000hours/d095919b-1dd0-4aaa-9975-7828824d878a?utm_source=80kwebsite",
-        "posted": "2026-12-07T00:04:41+00:00",
-        "closes": null,
-        "tier": "Remote — Global",
-        "location": "Remote, Global",
-        "source": "80,000 Hours job board"
-      },
-      {
-        "title": "Data Scientist / Senior Data Scientist, AI Policy",
-        "org": "SecureBio",
-        "url": "https://securebio.org/careers/data-scientist-policy?utm_source=80000hours&utm_medium=job-board",
-        "posted": "2026-12-07T00:04:55+00:00",
+        "title": "Head of the Effective Altruism Infrastructure Fund",
+        "org": "Centre for Effective Altruism",
+        "url": "https://www.centreforeffectivealtruism.org/careers?ashby_jid=8e148719-fe10-44bf-9172-35e8b1ea99df&utm_source=80000hours&utm_medium=job-board",
+        "posted": "2026-12-10T00:04:00+00:00",
         "closes": null,
         "tier": "Remote — Global",
         "location": "Remote, Global",
