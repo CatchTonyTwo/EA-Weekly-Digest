@@ -1,53 +1,74 @@
 *EA Weekly Digest — EA Barcelona*
-_Draft generated Monday, Dec 14 23:13 (Europe/Madrid)_. _Review, edit, personalise — then send._
+_Draft generated Monday, Dec 21 13:49 (Europe/Madrid)_. _Review, edit, personalise — then send._
 
 👇 *THIS WEEK*
 
-🗓️ *Responsible Tech Barcelona : drinks* & networking* _(Not organised by us but relevant!)_
-> 🗓️ *Tomorrow* (Tuesday, Dec 15 | 19:00 – 21:00)
-> 📍 Bar 64 | Chess-inspired cocktail bar (Pg. de St. Joan)
-> 👉 https://luma.com/wtqfoyow
+_(no events found for this week)_
 
-🗓️ *Club de lectura: posts de LessWrong* _(Organised by EA Madrid)_
-> 🗓️ *Tomorrow* (Tuesday, Dec 15 | 22:30 – 23:30)
-> 👉 https://www.meetup.com/effective-altruism-madrid/events/317628812/
+🗓️ *COMING UP SOON*
+
+🗓️ *Effective altruism coworking session*
+> 🗓️ Wednesday, Jan 13 | 10:00 – 13:00
+> 📍 Sopa Barcelona (Carrer de Roc Boronat)
+> 👉 https://luma.com/n1iee522
 
 🚀 *OPPORTUNITIES & JOBS*
 
 📍 *Remote — Europe*
 
-💼 *Expression of Interest, Incubator Lead* — Effective Altruism Netherlands
-> 🌍 Remote, Netherlands
-> ⏰ Deadline: Dec 14
-> 👉 https://effectiefaltruisme.nl/en/incubator?utm_source=80000hours&utm_medium=job-board
+💼 *Operations Associate, Recruitment and People* — The Future Society
+> 🌍 Remote, USA, Remote, UK
+> ⏰ Deadline: Jan 03
+> 👉 https://thefuturesociety.org/work-with-us/?utm_source=80000hours&utm_medium=job-board#operations-associate
+
+💼 *Senior Operations Associate, Finance and Compliance* — The Future Society
+> 🌍 Remote, USA, Remote, UK
+> ⏰ Deadline: Jan 03
+> 👉 https://thefuturesociety.org/work-with-us/?utm_source=80000hours&utm_medium=job-board#senior-operations-associate
+
+💼 *Operations Manager / Operations Director* — Camlin
+> 🌍 Remote, Europe
+> 👉 https://docs.google.com/document/d/1w2qdFOCux8EzCTJ6rJrbN3ZhdDQHbhryAuUWfAWiQsM/edit?tab=t.0&utm_source=80000hours&utm_medium=job-board
+
+💼 *Project Manager* — Camlin
+> 🌍 Remote, UK, San Francisco Bay Area
+> 👉 https://docs.google.com/document/d/1lsoDEfV_ihteKtiNJ3Gj8G1CatlcvCdy9lkcYCyuSCo/edit?tab=t.0&utm_source=80000hours&utm_medium=job-board#heading=h.ogbk6na3p43t
+
+💼 *Co-founder, Chief Operating Officer* — SEAL
+> 🌍 Remote, Europe
+> 👉 https://joinseal.eu/jobs/seal-cofounder-coo.pdf?utm_source=80000hours&utm_medium=job-board
+
+💼 *Co-founder, EU AI Policy* — SEAL
+> 🌍 Remote, Europe
+> 👉 https://joinseal.eu/jobs/seal-cofounder-eu-ai-policy.pdf?utm_source=80000hours&utm_medium=job-board
 
 📍 *Remote — Global*
 
-💼 *Content Editors and Specialists* — Centre for Effective Altruism
+💼 *Technical AI Safety Project Sprint* — BlueDot Impact
 > 🌍 Remote, Global
-> ⏰ Deadline: Jan 04
-> 👉 https://www.centreforeffectivealtruism.org/careers?ashby_jid=f500ed7b-4ce1-4068-b178-2722a49555c5&utm_source=80000hours&utm_medium=job-board
+> ⏰ Deadline: Dec 27
+> 👉 https://bluedot.org/courses/technical-ai-safety-project?utm_source=80000hours&utm_medium=job-board
 
-💼 *Digital Minds Fellowship (Summer 2027)* — Cambridge University, Cambridge Digital Minds
-> 🌍 Cambridge, UK, Remote, Global
-> ⏰ Deadline: Jan 31
-> 👉 https://digitalminds.cam/fellowship/?utm_source=80000hours&utm_medium=job-board
+💼 *Student Partner* — Giving What We Can
+> 🌍 Remote, Global
+> ⏰ Deadline: Jan 03
+> 👉 https://www.givingwhatwecan.org/careers/student-partner?utm_source=80000hours&utm_medium=job-board
 
-💼 *Research Engineer* — FAR AI
+💼 *Fellow, AI Resilience* — Renaissance Philanthropy
 > 🌍 Remote, Global, San Francisco Bay Area
-> 👉 https://jobs.ashbyhq.com/far.ai/52e76732-999b-402f-a908-c4e8b3e7714b?embed=js&utm_source=80000hours&utm_medium=job-board
+> 👉 https://docs.google.com/document/d/1P6Smr1jR-QlEmrv2vSjwEDLKRgyjEdw76yQcMyMB_Lg/edit?tab=t.u2y2e8gve53h&utm_source=80000hours&utm_medium=job-board
 
-💼 *Volunteer, Communications Team* — PauseAI
+💼 *Grant, Transformative AI Fund* — Centre for Effective Altruism
 > 🌍 Remote, Global
-> 👉 https://forms.gle/RBji4MKCmyUKtyHZ6?utm_source=80000hours&utm_medium=job-board
+> 👉 https://funds.effectivealtruism.org/funds/transformative-ai?utm_source=80000hours&utm_medium=job-board
 
-💼 *Evaluation Auditor, Training and Certification Programme* — Generality Labs
-> 🌍 London, UK, Remote, Global
-> 👉 https://generality.org/careers/evaluation-auditor/?utm_source=80000hours&utm_medium=job-board
-
-💼 *Head of the Effective Altruism Infrastructure Fund* — Centre for Effective Altruism
+💼 *Digital Media Accelerator* — Future of Life Institute
 > 🌍 Remote, Global
-> 👉 https://www.centreforeffectivealtruism.org/careers?ashby_jid=8e148719-fe10-44bf-9172-35e8b1ea99df&utm_source=80000hours&utm_medium=job-board
+> 👉 https://futureoflife.org/project/digital-media-accelerator/?utm_source=newsletter.futureoflife.org&utm_medium=newsletter&utm_campaign=future-of-life-institute-newsletter-one-big-beautiful-bill-banning-state-ai-laws
+
+💼 *Operations Lead (UK)* — Outcapped
+> 🌍 Remote, Global
+> 👉 https://www.outcapped.com/outcapped-careers/?ashby_jid=41304d98-b8d9-4d83-993b-4114a90fd1fa&utm_source=80000hours&utm_medium=job-board
 
 💡 Quieter week — a good moment to point people to evergreen resources:
 
