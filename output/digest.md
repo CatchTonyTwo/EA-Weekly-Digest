@@ -1,11 +1,15 @@
 *EA Weekly Digest — EA Barcelona*
-_Draft generated Monday, Dec 21 13:49 (Europe/Madrid)_. _Review, edit, personalise — then send._
+_Draft generated Monday, Dec 28 15:01 (Europe/Madrid)_. _Review, edit, personalise — then send._
 
 👇 *THIS WEEK*
 
 _(no events found for this week)_
 
 🗓️ *COMING UP SOON*
+
+🗓️ *Club de lectura: Scott Alexander contra Pinker* _(Organised by EA Madrid)_
+> 🗓️ Tuesday, Jan 12 | 22:30
+> 👉 https://www.meetup.com/effective-altruism-madrid/events/317771775/
 
 🗓️ *Effective altruism coworking session*
 > 🗓️ Wednesday, Jan 13 | 10:00 – 13:00
@@ -16,59 +20,54 @@ _(no events found for this week)_
 
 📍 *Remote — Europe*
 
-💼 *Operations Associate, Recruitment and People* — The Future Society
-> 🌍 Remote, USA, Remote, UK
-> ⏰ Deadline: Jan 03
-> 👉 https://thefuturesociety.org/work-with-us/?utm_source=80000hours&utm_medium=job-board#operations-associate
+💼 *Finance and Compliance Associate / Finance and Compliance Specialist* — Safe AI Forum
+> 🌍 Remote, UK, London, UK
+> ⏰ Deadline: Jan 18
+> 👉 https://saif.org/opportunities/?ashby_jid=db709ec7-fea7-41a0-a3eb-859441e3e8b9&utm_source=80000hours&utm_medium=job-board
 
-💼 *Senior Operations Associate, Finance and Compliance* — The Future Society
-> 🌍 Remote, USA, Remote, UK
-> ⏰ Deadline: Jan 03
-> 👉 https://thefuturesociety.org/work-with-us/?utm_source=80000hours&utm_medium=job-board#senior-operations-associate
+💼 *Operations Director, People* — Camlin
+> 🌍 Remote, Europe, Remote, USA
+> 👉 https://camlin.co/careers/?utm_source=80000hours&utm_medium=job-board#ops-people
 
-💼 *Operations Manager / Operations Director* — Camlin
-> 🌍 Remote, Europe
-> 👉 https://docs.google.com/document/d/1w2qdFOCux8EzCTJ6rJrbN3ZhdDQHbhryAuUWfAWiQsM/edit?tab=t.0&utm_source=80000hours&utm_medium=job-board
+💼 *Operations Director, Finance* — Camlin
+> 🌍 Remote, Europe, Remote, USA
+> 👉 https://camlin.co/careers/?utm_source=80000hours&utm_medium=job-board#ops-finance
 
-💼 *Project Manager* — Camlin
-> 🌍 Remote, UK, San Francisco Bay Area
-> 👉 https://docs.google.com/document/d/1lsoDEfV_ihteKtiNJ3Gj8G1CatlcvCdy9lkcYCyuSCo/edit?tab=t.0&utm_source=80000hours&utm_medium=job-board#heading=h.ogbk6na3p43t
+💼 *Chief Operating Officer* — Camlin
+> 🌍 Remote, Europe, Remote, USA
+> 👉 https://camlin.co/careers/?utm_source=80000hours&utm_medium=job-board#coo
 
-💼 *Co-founder, Chief Operating Officer* — SEAL
-> 🌍 Remote, Europe
-> 👉 https://joinseal.eu/jobs/seal-cofounder-coo.pdf?utm_source=80000hours&utm_medium=job-board
-
-💼 *Co-founder, EU AI Policy* — SEAL
-> 🌍 Remote, Europe
-> 👉 https://joinseal.eu/jobs/seal-cofounder-eu-ai-policy.pdf?utm_source=80000hours&utm_medium=job-board
+💼 *Talent Acquisition Lead, AI* — SecureBio
+> 🌍 Remote, USA, Remote, Europe
+> 👉 https://securebio.org/careers/ai-talent-lead?utm_source=80000hours&utm_medium=job-board
 
 📍 *Remote — Global*
 
-💼 *Technical AI Safety Project Sprint* — BlueDot Impact
-> 🌍 Remote, Global
-> ⏰ Deadline: Dec 27
-> 👉 https://bluedot.org/courses/technical-ai-safety-project?utm_source=80000hours&utm_medium=job-board
+💼 *Operations Specialist* — SteadRise
+> 🌍 San Francisco Bay Area, London, UK
+> ⏰ Deadline: Jan 10
+> 👉 https://steadrise.org/careers/operations-specialist?utm_source=80000hours&utm_medium=job-board
 
-💼 *Student Partner* — Giving What We Can
+💼 *SPAR Fellowship* — Kairos
 > 🌍 Remote, Global
-> ⏰ Deadline: Jan 03
-> 👉 https://www.givingwhatwecan.org/careers/student-partner?utm_source=80000hours&utm_medium=job-board
+> ⏰ Deadline: Jan 13
+> 👉 https://sparai.org/?utm_source=80000hours&utm_medium=job-board
 
-💼 *Fellow, AI Resilience* — Renaissance Philanthropy
+💼 *Expression of Interest, Program Manager / Senior Program Manager* — Quorum
 > 🌍 Remote, Global, San Francisco Bay Area
-> 👉 https://docs.google.com/document/d/1P6Smr1jR-QlEmrv2vSjwEDLKRgyjEdw76yQcMyMB_Lg/edit?tab=t.u2y2e8gve53h&utm_source=80000hours&utm_medium=job-board
+> 👉 https://jobs.ashbyhq.com/quorumai/c37ef04b-2680-4ded-81a7-c03a23ebcb2d?utm_source=80000hours&utm_medium=job-board
 
-💼 *Grant, Transformative AI Fund* — Centre for Effective Altruism
+💼 *Expression of Interest, Systems Associate* — Quorum
 > 🌍 Remote, Global
-> 👉 https://funds.effectivealtruism.org/funds/transformative-ai?utm_source=80000hours&utm_medium=job-board
+> 👉 https://jobs.ashbyhq.com/quorumai/98907636-c9b8-46ac-833c-5a520e3f4166?utm_source=80000hours&utm_medium=job-board
 
-💼 *Digital Media Accelerator* — Future of Life Institute
-> 🌍 Remote, Global
-> 👉 https://futureoflife.org/project/digital-media-accelerator/?utm_source=newsletter.futureoflife.org&utm_medium=newsletter&utm_campaign=future-of-life-institute-newsletter-one-big-beautiful-bill-banning-state-ai-laws
+💼 *Expression of Interest, Associate* — Quorum
+> 🌍 Remote, Global, San Francisco Bay Area
+> 👉 https://jobs.ashbyhq.com/quorumai/61e9c923-26b9-4e8d-a2b3-000be145d67b?utm_source=80000hours&utm_medium=job-board
 
-💼 *Operations Lead (UK)* — Outcapped
+💼 *Biosecurity Course* — BlueDot Impact
 > 🌍 Remote, Global
-> 👉 https://www.outcapped.com/outcapped-careers/?ashby_jid=41304d98-b8d9-4d83-993b-4114a90fd1fa&utm_source=80000hours&utm_medium=job-board
+> 👉 https://bluedot.org/courses/biosecurity?utm_source=80000hours&utm_medium=job-board
 
 💡 Quieter week — a good moment to point people to evergreen resources:
 
